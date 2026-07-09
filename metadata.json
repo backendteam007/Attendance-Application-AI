@@ -1,0 +1,6 @@
+{
+  "name": "Attendance Management System",
+  "description": "A secure, GPS-enabled mobile attendance app and admin portal featuring geofencing, device binding, selfie audits, leave approvals, and live API logs.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
